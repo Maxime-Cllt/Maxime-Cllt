@@ -122,8 +122,6 @@ I mostly move between **Rust, Java, Kotlin, Python, TypeScript, Go and C**, with
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Maxime-Cllt&theme=github_dark" alt="Repos per language" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Maxime-Cllt&theme=github_dark" alt="Most commit language" />
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api?username=Maxime-Cllt&show_icons=true&hide_border=true&bg_color=000000&title_color=22D3EE&text_color=ffffff&icon_color=22D3EE" alt="GitHub stats" />
-
 </div>
 
 ---
