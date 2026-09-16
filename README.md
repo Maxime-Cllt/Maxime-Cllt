@@ -26,7 +26,7 @@
 
 ## `whoami`
 
-I'm **Maxime**, a developer who likes working close to the metal and close to the data — whether that means checking a CSV file for unsafe values, computing fractals with MPI, or building an app end to end from backend to UI.
+I'm **Maxime**, a developer who likes working close to the metal and close to the data.
 
 I mostly move between **Rust, Java, Kotlin, Python, TypeScript, Go and C**, with **Svelte / SvelteKit** for the frontend when a project needs one. On the infra side I'm just as comfortable with **PostgreSQL, MongoDB and Redis** for storage, wrapped up with **Docker** and run on **Linux**. Lately I've also been digging into local AI — serving models with **vLLM** and **Ollama**, and using **Qdrant** for vector search.
 
