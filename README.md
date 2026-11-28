@@ -41,23 +41,49 @@ Lately I've been digging into **local AI**: serving models with **vLLM** and **O
 ## 🧰 Tech stack
  
 <div align="center">
-<img src="https://skillicons.dev/icons?i=rust,bun,java,kotlin,python,ts,svelte,go,c&perline=10" alt="Languages & frameworks icons" />
-<br /><br />
- 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=FBF0DF) ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=22D3EE) ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![SvelteKit](https://img.shields.io/badge/SvelteKit-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=22D3EE) ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=22D3EE)
- 
-<br />
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,linux,bash,git,githubactions&perline=10" alt="Data & infra icons" />
-<br /><br />
- 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=22D3EE) ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=22D3EE) ![Redis](https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=22D3EE) ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=22D3EE) ![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=22D3EE) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=22D3EE) ![CI/CD](https://img.shields.io/badge/CI%2FCD-000000?style=flat-square&logoColor=22D3EE)
- 
-<br />
-![MPI](https://img.shields.io/badge/MPI-Parallel%20Computing-000000?style=flat-square&logoColor=22D3EE) ![vLLM](https://img.shields.io/badge/vLLM-000000?style=flat-square&logoColor=22D3EE) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=22D3EE) ![Qdrant](https://img.shields.io/badge/Qdrant-000000?style=flat-square&logo=qdrant&logoColor=22D3EE) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-000000?style=flat-square&logoColor=22D3EE)
- 
-<br />
-![Systems Programming](https://img.shields.io/badge/Systems%20Programming-000000?style=flat-square&logoColor=22D3EE) ![Data Engineering](https://img.shields.io/badge/Data%20Engineering-000000?style=flat-square&logoColor=22D3EE) ![Data Quality](https://img.shields.io/badge/Data%20Quality-000000?style=flat-square&logoColor=22D3EE) ![HPC](https://img.shields.io/badge/HPC-000000?style=flat-square&logoColor=22D3EE) ![LLM Inference](https://img.shields.io/badge/LLM%20Inference-000000?style=flat-square&logoColor=22D3EE) ![Vector Search](https://img.shields.io/badge/Vector%20Search-000000?style=flat-square&logoColor=22D3EE) ![Linear Algebra](https://img.shields.io/badge/Linear%20Algebra-000000?style=flat-square&logoColor=22D3EE)
- 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,bun,java,kotlin,python,ts,svelte,go,c&perline=10" alt="Languages & frameworks icons" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=FBF0DF" alt="Bun" />
+  <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=22D3EE" alt="Java" />
+  <img src="https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=22D3EE" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Svelte-000000?style=flat-square&logo=svelte&logoColor=22D3EE" alt="Svelte" />
+  <img src="https://img.shields.io/badge/SvelteKit-000000?style=flat-square&logo=svelte&logoColor=22D3EE" alt="SvelteKit" />
+  <img src="https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=22D3EE" alt="Go" />
+  <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=22D3EE" alt="C" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,linux,bash,git,githubactions&perline=10" alt="Data & infra icons" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=22D3EE" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=22D3EE" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=22D3EE" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=22D3EE" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=22D3EE" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/CI%2FCD-000000?style=flat-square&logoColor=22D3EE" alt="CI/CD" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MPI-Parallel%20Computing-000000?style=flat-square&logoColor=22D3EE" alt="MPI" />
+  <img src="https://img.shields.io/badge/vLLM-000000?style=flat-square&logoColor=22D3EE" alt="vLLM" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=22D3EE" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Qdrant-000000?style=flat-square&logo=qdrant&logoColor=22D3EE" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-000000?style=flat-square&logoColor=22D3EE" alt="Deep Learning" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Systems%20Programming-000000?style=flat-square&logoColor=22D3EE" alt="Systems Programming" />
+  <img src="https://img.shields.io/badge/Data%20Engineering-000000?style=flat-square&logoColor=22D3EE" alt="Data Engineering" />
+  <img src="https://img.shields.io/badge/Data%20Quality-000000?style=flat-square&logoColor=22D3EE" alt="Data Quality" />
+  <img src="https://img.shields.io/badge/HPC-000000?style=flat-square&logoColor=22D3EE" alt="HPC" />
+  <img src="https://img.shields.io/badge/LLM%20Inference-000000?style=flat-square&logoColor=22D3EE" alt="LLM Inference" />
+  <img src="https://img.shields.io/badge/Vector%20Search-000000?style=flat-square&logoColor=22D3EE" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/Linear%20Algebra-000000?style=flat-square&logoColor=22D3EE" alt="Linear Algebra" />
+</p>
 </div>
 ---
  
