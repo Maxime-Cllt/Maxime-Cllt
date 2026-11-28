@@ -36,11 +36,11 @@ I mostly move between **Rust, Java, Kotlin, Python, TypeScript, Go and C**, with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,java,kotlin,python,ts,js,svelte,nodejs,go,c&perline=10" alt="Languages & frameworks icons" />
+<img src="https://skillicons.dev/icons?i=rust,bun,java,kotlin,python,ts,svelte,go,c&perline=10" alt="Languages & frameworks icons" />
 
 <br /><br />
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=22D3EE) ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=22D3EE) ![Svelte](https://img.shields.io/badge/Svelte-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![SvelteKit](https://img.shields.io/badge/SvelteKit-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=22D3EE) ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=22D3EE)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=FBF0DF) ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=22D3EE) ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![SvelteKit](https://img.shields.io/badge/SvelteKit-000000?style=flat-square&logo=svelte&logoColor=22D3EE) ![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=22D3EE) ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=22D3EE)
 
 <br />
 
